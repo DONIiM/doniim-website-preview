@@ -445,3 +445,7 @@ html:not(.js) .vcard__play { display: none; }
 .btn--sm { min-height: 40px; padding: 0 16px; font-size: 14px; gap: 6px; }
 .btn .icon--ext path { fill: none; stroke: currentColor; }
 .btn--sm .icon--ext { margin-left: 0; }
+
+.release__booklet { margin-top: 8px; }
+.release__booklet summary { cursor: pointer; font-weight: 600; }
+.release__booklet img { display: block; width: 100%; height: auto; margin-block: 10px 6px; border-radius: var(--radius); }
