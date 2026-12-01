@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://doniim.github.io/doniim-website-preview/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://doniim.github.io/doniim-website-preview/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doniim.github.io/doniim-website-preview/en/"/>
+    <loc>https://doniim.com/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://doniim.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doniim.com/en/"/>
   </url>
   <url>
-    <loc>https://doniim.github.io/doniim-website-preview/en/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://doniim.github.io/doniim-website-preview/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doniim.github.io/doniim-website-preview/en/"/>
+    <loc>https://doniim.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://doniim.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doniim.com/en/"/>
   </url>
   <url>
-    <loc>https://doniim.github.io/doniim-website-preview/page29329213.html</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://doniim.github.io/doniim-website-preview/page29329213.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doniim.github.io/doniim-website-preview/en/video/"/>
+    <loc>https://doniim.com/page29329213.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://doniim.com/page29329213.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doniim.com/en/video/"/>
   </url>
   <url>
-    <loc>https://doniim.github.io/doniim-website-preview/en/video/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://doniim.github.io/doniim-website-preview/page29329213.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://doniim.github.io/doniim-website-preview/en/video/"/>
+    <loc>https://doniim.com/en/video/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://doniim.com/page29329213.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doniim.com/en/video/"/>
   </url>
 </urlset>
