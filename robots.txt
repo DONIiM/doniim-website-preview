@@ -1,0 +1,5 @@
+# Тестовая сборка: страницы закрыты метатегом noindex.
+User-agent: *
+Allow: /
+
+Sitemap: https://doniim.github.io/doniim-website-preview/sitemap.xml

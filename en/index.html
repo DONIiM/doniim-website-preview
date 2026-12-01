@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>DONIiM — Ethnic Cinematic Electronica · music project by Dmitriy Opekunov</title>
+  <meta name="description" content="DONIiM is Dmitriy Opekunov&#x27;s Ethnic Cinematic Electronica project: the albums Life in Mobile Studio and Consciousness, the singles Sahara and Tango, music videos and the story behind the project.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://doniim.github.io/doniim-website-preview/en/">
+  <link rel="alternate" hreflang="ru" href="https://doniim.github.io/doniim-website-preview/">
+  <link rel="alternate" hreflang="en" href="https://doniim.github.io/doniim-website-preview/en/">
+  <link rel="alternate" hreflang="x-default" href="https://doniim.github.io/doniim-website-preview/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DONIiM">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="DONIiM — Ethnic Cinematic Electronica · music project by Dmitriy Opekunov">
+  <meta property="og:description" content="DONIiM is Dmitriy Opekunov&#x27;s Ethnic Cinematic Electronica project: the albums Life in Mobile Studio and Consciousness, the singles Sahara and Tango, music videos and the story behind the project.">
+  <meta property="og:url" content="https://doniim.github.io/doniim-website-preview/en/">
+  <meta property="og:image" content="https://doniim.github.io/doniim-website-preview/assets/img/hero-1672.jpg">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0b0d12">
+  <script>
+    /* Тема до первой отрисовки: ручной выбор → системная настройка → тёмная */
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('doniim-theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') {
+        t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark';
+      }
+      document.documentElement.setAttribute('data-theme', t);
+      document.documentElement.className += ' js';
+    })();
+  </script>
+  <link rel="preload" href="../assets/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="../assets/favicon.ico" sizes="any">
+  <link rel="stylesheet" href="../assets/styles.css?v=202612011614">
+</head>
+<body class="page-home">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top" id="top">
+    <div class="top__inner">
+      <a class="logo" href="../en/" aria-label="DONIiM — home">DONIiM</a>
+      <nav class="nav" id="site-nav" aria-label="Main menu">
+        <ul class="nav__list">
+            <li><a class="nav__link" href="#music">Music</a></li>
+            <li><a class="nav__link" href="#sound">Sound</a></li>
+            <li><a class="nav__link" href="#about">About</a></li>
+            <li><a class="nav__link" href="../en/video/">Video</a></li>
+        </ul>
+      </nav>
+      <div class="top__tools">
+        <a class="lang" href="../" hreflang="ru" lang="ru" aria-label="Русская версия">RU</a>
+        <button class="theme-toggle" type="button" id="theme-toggle"
+          data-to-light="Switch to light theme" data-to-dark="Switch to dark theme"
+          data-light="Light" data-dark="Dark" aria-label="Switch to light theme">
+          <svg class="icon icon--sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><svg class="icon icon--moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6Z"/></svg><span class="theme-toggle__text" id="theme-toggle-text">Light</span>
+        </button>
+        <button class="menu-toggle" type="button" id="menu-toggle" aria-expanded="false" aria-controls="site-nav"
+          data-open="Menu" data-close="Close menu">
+          <span class="menu-toggle__bars" aria-hidden="true"></span><span class="visually-hidden">Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="intro" aria-labelledby="intro-title">
+      <figure class="panel">
+        <img class="panel__img" src="../assets/img/hero-1672.jpg" srcset="../assets/img/hero-960.jpg 960w, ../assets/img/hero-1672.jpg 1672w"
+          sizes="(min-width: 1368px) 1240px, 100vw" width="1672" height="941" alt="A lone figure on a dune ridge against a desert sunset" fetchpriority="high">
+      </figure>
+      <div class="intro__body">
+        <p class="intro__kicker">Ethnic Cinematic Electronica</p>
+        <h1 class="intro__title" id="intro-title">Sound beyond boundaries</h1>
+        <p class="intro__lead">A music project by Dmitriy Opekunov. Eastern instruments, synthesizers and a cinematic atmosphere.</p>
+        <div class="intro__actions">
+          <a class="btn btn--outline" href="#music"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>Listen</a>
+          <a class="btn btn--outline" href="#about">About</a>
+        </div>
+      </div>
+      <div class="latest" id="music" aria-labelledby="latest-title">
+        <div class="latest__head">
+          <h2 class="latest__title" id="latest-title">Latest releases</h2>
+          <a class="latest__more" href="#discography">Discography</a>
+        </div>
+        <ul class="latest__grid">
+          <li class="lcard">
+            <a class="lcard__link" href="https://music.apple.com/us/album/sahara-single/1681353391" target="_blank" rel="noopener">
+              <span class="lcard__art"><img src="../assets/img/sahara-cover.jpg" alt="Cover art for the Sahara single" width="640" height="360" loading="lazy" decoding="async"></span>
+              <span class="lcard__title">Sahara</span>
+              <span class="lcard__meta">Single · 2022</span>
+              <span class="lcard__platform">Apple Music<svg class="icon icon--ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span>
+              <span class="visually-hidden"> (opens in a new tab)</span>
+            </a>
+          </li>
+          <li class="lcard">
+            <a class="lcard__link" href="https://music.apple.com/us/album/tango-single/1681561052" target="_blank" rel="noopener">
+              <span class="lcard__art"><img src="../assets/img/tango-cover.jpg" alt="Cover art for the Tango single" width="640" height="360" loading="lazy" decoding="async"></span>
+              <span class="lcard__title">Tango</span>
+              <span class="lcard__meta">Single · 2022</span>
+              <span class="lcard__platform">Apple Music<svg class="icon icon--ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span>
+              <span class="visually-hidden"> (opens in a new tab)</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="discography" aria-labelledby="music-title">
+      <div class="section__head"><span class="section__index" aria-hidden="true">01</span><h2 class="section__title" id="music-title">Discography</h2></div>
+      <ol class="releases">
+        <li class="release">
+          <div class="release__art"><img src="../assets/img/cover-life-in-mobile-studio.jpg" alt="Life in Mobile Studio album cover: a smartphone running iMaschine2" width="1200" height="720" loading="lazy" decoding="async"></div>
+          <div class="release__body">
+            <p class="release__meta">Album · 2017</p>
+            <h3 class="release__title">Life in Mobile Studio</h3>
+            <p class="release__text">The first album, written entirely in a mobile app. Music with touches of acid jazz.</p>
+            <div class="release__listen">
+              <p class="release__listen-label" id="listen-1">Listen</p>
+              <ul class="release__links" aria-labelledby="listen-1">
+              <li><a class="btn btn--outline btn--sm release__link" href="https://music.yandex.ru/album/6814288" target="_blank" rel="noopener">Yandex Music<svg class="icon icon--ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+              <li><a class="btn btn--outline btn--sm release__link" href="https://open.spotify.com/album/2JpcCQX7gyARtFdcIhN24p" target="_blank" rel="noopener">Spotify<svg class="icon icon--ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+              </ul>
+            </div>
+          </div>
+        </li>
+        <li class="release">
+          <div class="release__art"><img src="../assets/img/cover-consciousness.jpg" alt="Consciousness album cover: a glowing crumpled sheet" width="1200" height="720" loading="lazy" decoding="async"></div>
+          <div class="release__body">
+            <p class="release__meta">Album · 2018</p>
+            <h3 class="release__title">Consciousness</h3>
+            <p class="release__text">DONIiM’s second album opens with breakbeat and shifts into progressive house towards the end. It explores how human consciousness gives us the capacity to create and to destroy. The tracks reflect different sides of that capacity, from extreme sports, dance and entertainment to friendship, shared interests, violence and cruelty.</p>
+            <div class="release__listen">
+              <p class="release__listen-label" id="listen-2">Listen</p>
+              <ul class="release__links" aria-labelledby="listen-2">
+              <li><a class="btn btn--outline btn--sm release__link" href="https://music.yandex.ru/album/6853970" target="_blank" rel="noopener">Yandex Music<svg class="icon icon--ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+              <li><a class="btn btn--outline btn--sm release__link" href="https://open.spotify.com/album/0eu3eifwhpFTNkK6enYejx" target="_blank" rel="noopener">Spotify<svg class="icon icon--ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+              </ul>
+            </div>
+          </div>
+        </li>
+      </ol>
+      <div class="where" aria-labelledby="where-title">
+        <div class="where__head">
+          <h3 class="where__title" id="where-title">Where to listen</h3>
+          <p class="where__note">DONIiM on music services. Playback depends on your region and account.</p>
+        </div>
+        <ul class="platforms">
+          <li><a class="platform" href="https://music.apple.com/us/artist/doniim/1255093658" target="_blank" rel="noopener"><span class="platform__name">Apple Music<svg class="icon icon--ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span><span class="platform__note">Sahara, Tango, The Machine</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a class="platform" href="https://music.yandex.ru/artist/6915370" target="_blank" rel="noopener"><span class="platform__name">Yandex Music<svg class="icon icon--ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span><span class="platform__note">Tango, The Machine, 20 кг картошки</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a class="platform" href="https://music.youtube.com/channel/UCopull6VN4q3Zys8mIMgmmQ" target="_blank" rel="noopener"><span class="platform__name">YouTube Music<svg class="icon icon--ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span><span class="platform__note">Sahara, Tango, The Machine</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a class="platform" href="https://www.shazam.com/artist/doniim/1255093658" target="_blank" rel="noopener"><span class="platform__name">Shazam<svg class="icon icon--ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span><span class="platform__note">Sahara, Tango, The Machine</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a class="platform" href="https://vk.com/artist/doniim_mtu1mdmxnjc3mw" target="_blank" rel="noopener"><span class="platform__name">VK Music<svg class="icon icon--ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span><span class="platform__note">Sahara, Tango, The Machine</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a class="platform" href="https://ok.ru/music/artist/122885788348979?ysclid=lu2s8kddns704418727" target="_blank" rel="noopener"><span class="platform__name">OK Music<svg class="icon icon--ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span><span class="platform__note">Sahara, Tango, The Machine</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a class="platform" href="https://soundcloud.com/doniim-music" target="_blank" rel="noopener"><span class="platform__name">SoundCloud<svg class="icon icon--ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span><span class="platform__note">Sahara, Tango, The Machine</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a class="platform" href="https://www.last.fm/ru/music/Doniim" target="_blank" rel="noopener"><span class="platform__name">Last.fm<svg class="icon icon--ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span><span class="platform__note">20 кг картошки</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a class="platform" href="https://www.deezer.com/nl/artist/12745717?host=0&amp;utm_campaign=clipboard-generic&amp;utm_source=user_sharing&amp;utm_content=artist-12745717&amp;deferredFl=1" target="_blank" rel="noopener"><span class="platform__name">Deezer<svg class="icon icon--ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span><span class="platform__note">Sahara, Digital Step</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a class="platform" href="https://open.spotify.com/artist/5JQbhwmBrvngn2tPF1jVIi" target="_blank" rel="noopener"><span class="platform__name">Spotify<svg class="icon icon--ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span><span class="platform__note">Sahara, Tango, 20 кг картошки</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a class="platform" href="https://zvuk.com/artist/209445295" target="_blank" rel="noopener"><span class="platform__name">Zvuk<svg class="icon icon--ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span><span class="platform__note">Sahara, Tango, The Machine</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a class="platform" href="https://music.amazon.com/artists/B073P8BNN1/doniim" target="_blank" rel="noopener"><span class="platform__name">Amazon Music<svg class="icon icon--ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></span><span class="platform__note">Life in Mobile Studio, Singles 2</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section sound" id="sound" aria-labelledby="sound-title">
+      <div class="section__head"><span class="section__index" aria-hidden="true">02</span><h2 class="section__title" id="sound-title">Sound</h2></div>
+      <div class="sound__grid">
+        <div class="sound__intro">
+          <p class="sound__name">Ethnic Cinematic Electronica</p>
+          <p class="sound__lead">A signature sound where three directions meet.</p>
+          <svg class="venn" viewBox="0 0 420 380" role="img" aria-label="Ethnic Cinematic Electronica: Ethnic / Organic, Melodic Electronic, Cinematic Atmosphere">
+            <circle class="venn__c venn__c--ethnic" cx="150" cy="140" r="110"/>
+            <circle class="venn__c venn__c--melodic" cx="270" cy="140" r="110"/>
+            <circle class="venn__c venn__c--cinematic" cx="210" cy="240" r="110"/>
+            <text x="112" y="112" text-anchor="middle">Ethnic</text><text x="112" y="132" text-anchor="middle">Organic</text>
+            <text x="308" y="112" text-anchor="middle">Melodic</text><text x="308" y="132" text-anchor="middle">Electronic</text>
+            <text x="210" y="300" text-anchor="middle">Cinematic</text><text x="210" y="320" text-anchor="middle">Atmosphere</text>
+            <text class="venn__core" x="210" y="183" text-anchor="middle">DONIiM</text>
+          </svg>
+        </div>
+        <ul class="dirs">
+          <li class="dir dir--ethnic"><span class="dir__dot" aria-hidden="true"></span>
+            <h3 class="dir__name">Ethnic / Organic</h3><p class="dir__text">Eastern instruments and organic, living timbres.</p></li>
+          <li class="dir dir--melodic"><span class="dir__dot" aria-hidden="true"></span>
+            <h3 class="dir__name">Melodic Electronic</h3><p class="dir__text">Synthesizers, deep bass and expressive melodies.</p></li>
+          <li class="dir dir--cinematic"><span class="dir__dot" aria-hidden="true"></span>
+            <h3 class="dir__name">Cinematic Atmosphere</h3><p class="dir__text">Orchestral elements and a mystical atmosphere.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="section__head"><span class="section__index" aria-hidden="true">03</span><h2 class="section__title" id="about-title">About</h2></div>
+      <div class="about__grid">
+        <figure class="about__portrait"><img src="../assets/img/portrait.jpg" width="600" height="560" alt="Dmitriy Opekunov, the artist behind DONIiM, black-and-white portrait" loading="lazy" decoding="async"></figure>
+        <div class="about__text">
+          <p>DONIiM is a music project by Dmitriy Opekunov. He came back to music around 2015 and started writing tracks in Native Instruments&#x27; iMaschine2 mobile app, mostly on the metro on his way to and from work.</p>
+          <p>Within a couple of years this became Life in Mobile Studio, the project&#x27;s first album. The name DONIiM stands for Dmitriy Opekunov Native Instruments iMaschine.</p>
+          <details class="story" id="story">
+            <summary><span class="story__label">The story of the project</span><span class="story__hint">In the artist&#x27;s own words</span><span class="story__icon" aria-hidden="true"></span></summary>
+            <div class="story__body">
+              <figure class="story__photo"><img src="../assets/img/story-2017.jpg" width="1400" height="1050" alt="A smartphone running iMaschine2 with earphones, 2017" loading="lazy" decoding="async"><figcaption>The mobile studio, July 2017</figcaption></figure>
+            <p>Hi everyone!</p>
+            <p>Let me start at the very beginning. My name is Dmitriy, and I was born in the USSR… OK, let&#x27;s skip part of my life and go straight to the music.</p>
+            <p>I&#x27;m not a professional musician. I started making my first tracks back at school. Does anyone remember a music maker called Dance Machine? Then there was the little-known Orion. Then FL Studio. Some pieces from those years still hold up. But more on that in future posts.</p>
+            <p>My passion for music carried on through university and for a while after. Back then my friends knew me as HDD Sfinks. That name has a very interesting story; I&#x27;ll tell it some other time if you&#x27;re interested.</p>
+            <p>Then came a long break from music, and of course I missed a lot. Electronic music made a huge leap forward, and I fell behind. But the urge to create never went away and kept trying to break out.</p>
+            <p>I came back to music around 2015. There wasn&#x27;t much time for it: work, home, family, work again… But one day I came across Native Instruments&#x27; iMaschine2 mobile app. It was simple and intuitive for me, it sounded good, and above all it meant my music studio was always at hand.</p>
+            <p>So I started making music in a mobile app, and within a couple of years I had enough for a whole album.</p>
+            <p>Of course, if you listen to my first iMaschine2 pieces now, the quality is pretty rough. Over the years I kept improving and learned to squeeze almost everything out of a simple mobile app — everything it could do, and a few things it couldn&#x27;t.</p>
+            <p>I wrote music mostly on the metro, on my way to work and back home.</p>
+            <p>Altogether I wrote 37 complete pieces on my phone; some went into albums and some were released as singles.</p>
+            <p>When it came to releasing them on music platforms, I needed a name, a stage name. After a lot of ideas and options, DONIiM was born. It stands for Dmitriy Opekunov Native Instruments iMaschine.</p>
+            <p>And, as it turned out, that was a mistake!</p>
+            <p>The abbreviation didn&#x27;t work out too well, because many people mistake the capital “I” for a lowercase “l” and read the name as “DONLiM”. By the time I realised it, it was too late to change, so I decided to leave a little mystery.</p>
+            <p>That&#x27;s all about me. From here on, it&#x27;s only music, videos and new projects!</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section video-teaser" id="video" aria-labelledby="video-title">
+      <div class="section__head"><span class="section__index" aria-hidden="true">04</span><h2 class="section__title" id="video-title">Video</h2></div>
+      <article class="feature">
+        <a class="feature__media" href="../en/video/#sahara" aria-label="Sahara: All videos">
+          <img src="../assets/video/d47c07c97c42dd29d2f556b32cc11559.jpg" width="640" height="360" alt="Still from the video Sahara" loading="lazy" decoding="async">
+          <span class="feature__play" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg></span>
+          <span class="feature__dur">3:05</span>
+        </a>
+        <div class="feature__body">
+          <p class="feature__kind">Music video</p>
+          <h3 class="feature__title">Sahara</h3>
+          <p class="feature__text">Mesmerising desert views combined with African chants and a powerful electric guitar part. For everyone who loves ethnic rock!</p>
+          <p class="feature__actions">
+            <a class="btn btn--primary" href="../en/video/">All videos</a>
+            <a class="btn btn--quiet" href="https://rutube.ru/video/d47c07c97c42dd29d2f556b32cc11559/" target="_blank" rel="noopener">Watch on RUTUBE<svg class="icon icon--ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg><span class="visually-hidden"> (opens in a new tab)</span></a>
+          </p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot__inner">
+      <span class="foot__brand">DONIiM</span>
+      <span class="foot__pos">Ethnic Cinematic Electronica</span>
+      <span class="foot__note">Local prototype · not for publication · 202612011614</span>
+      <a class="foot__up" href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="../assets/main.js?v=202612011614" defer></script>
+</body>
+</html>

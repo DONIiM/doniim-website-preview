@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Страница не найдена — DONIiM</title>
+  <meta name="description" content="Возможно, адрес изменился. Музыка и видео — по ссылкам ниже.">
+  <meta name="robots" content="noindex, nofollow">
+
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DONIiM">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Страница не найдена — DONIiM">
+  <meta property="og:description" content="Возможно, адрес изменился. Музыка и видео — по ссылкам ниже.">
+
+  <meta property="og:image" content="https://doniim.github.io/doniim-website-preview/assets/img/hero-1672.jpg">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0b0d12">
+  <script>
+    /* Тема до первой отрисовки: ручной выбор → системная настройка → тёмная */
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('doniim-theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') {
+        t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark';
+      }
+      document.documentElement.setAttribute('data-theme', t);
+      document.documentElement.className += ' js';
+    })();
+  </script>
+  <link rel="preload" href="/doniim-website-preview/assets/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="/doniim-website-preview/assets/favicon.ico" sizes="any">
+  <link rel="stylesheet" href="/doniim-website-preview/assets/styles.css?v=202612011614">
+</head>
+<body class="page-404">
+  <a class="skip" href="#main">Перейти к содержанию</a>
+
+  <header class="top is-solid" id="top">
+    <div class="top__inner">
+      <a class="logo" href="/doniim-website-preview/" aria-label="DONIiM — на главную">DONIiM</a>
+      <nav class="nav" id="site-nav" aria-label="Основное меню">
+        <ul class="nav__list">
+            <li><a class="nav__link" href="/doniim-website-preview/#music">Музыка</a></li>
+            <li><a class="nav__link" href="/doniim-website-preview/#sound">Звучание</a></li>
+            <li><a class="nav__link" href="/doniim-website-preview/#about">Об артисте</a></li>
+            <li><a class="nav__link" href="/doniim-website-preview/page29329213.html">Видео</a></li>
+        </ul>
+      </nav>
+      <div class="top__tools">
+        <a class="lang" href="/doniim-website-preview/en/" hreflang="en" lang="en" aria-label="English version">EN</a>
+        <button class="theme-toggle" type="button" id="theme-toggle"
+          data-to-light="Включить светлую тему" data-to-dark="Включить тёмную тему"
+          data-light="Светлая" data-dark="Тёмная" aria-label="Включить светлую тему">
+          <svg class="icon icon--sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><svg class="icon icon--moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6Z"/></svg><span class="theme-toggle__text" id="theme-toggle-text">Светлая</span>
+        </button>
+        <button class="menu-toggle" type="button" id="menu-toggle" aria-expanded="false" aria-controls="site-nav"
+          data-open="Меню" data-close="Закрыть меню">
+          <span class="menu-toggle__bars" aria-hidden="true"></span><span class="visually-hidden">Меню</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="nf">
+      <p class="nf__code" aria-hidden="true">404</p>
+      <h1 class="nf__title">Страница не найдена</h1>
+      <p>Возможно, адрес изменился. Музыка и видео — по ссылкам ниже.</p>
+      <p class="nf__links"><a class="btn btn--primary" href="/doniim-website-preview/">DONIiM</a> <a class="btn btn--quiet" href="/doniim-website-preview/page29329213.html">Видео</a></p>
+      <p lang="en" class="nf__en">Page not found. <a class="link" href="/doniim-website-preview/en/">English home</a> · <a class="link" href="/doniim-website-preview/en/video/">Video</a></p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot__inner">
+      <span class="foot__brand">DONIiM</span>
+      <span class="foot__pos">Ethnic Cinematic Electronica</span>
+      <span class="foot__note">Локальный прототип · не для публикации · 202612011614</span>
+      <a class="foot__up" href="#top">Наверх</a>
+    </div>
+  </footer>
+
+  <script src="/doniim-website-preview/assets/main.js?v=202612011614" defer></script>
+</body>
+</html>
